@@ -237,3 +237,9 @@ details.more[open] summary{margin-bottom:8px}
   h1,h2,h3{break-after:avoid}
   li,.card,.feature{break-inside:avoid}
 }
+/* network drawing: fixed to the right so every node stays visible on any screen width */
+.hero svg.grid{inset:auto;right:0;top:0;width:52%;height:100%;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 30%);mask-image:linear-gradient(to right,transparent 0,#000 30%)}
+/* smooth jump to certificates */
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+figure:target img.cert{outline:3px solid var(--signal);outline-offset:4px}

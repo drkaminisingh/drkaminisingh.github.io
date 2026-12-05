@@ -4,7 +4,7 @@ Static site for GitHub Pages. No build step is needed.
 
 ## Publish
 1. Create a public repository named `<your-username>.github.io`.
-2. Upload every file in this folder (all files sit at the top level).
+2. Upload every file in this folder (keep the `assets/` folder).
 3. Open **Settings → Pages**, set the source to **Deploy from a branch**, and choose `main` / root.
 4. After a minute or two the site is live at `https://<your-username>.github.io`.
 
