@@ -243,3 +243,9 @@ details.more[open] summary{margin-bottom:8px}
 html{scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 figure:target img.cert{outline:3px solid var(--signal);outline-offset:4px}
+/* beyond research: photo feature */
+.feature-photo{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,3vw,34px);align-items:start;margin-bottom:20px}
+.feature-photo .fp-img img{border-radius:10px;aspect-ratio:1;object-fit:cover}
+.feature-photo p{margin:0 0 12px}
+.feature-photo blockquote{margin:6px 0 0}
+@media(max-width:760px){.feature-photo{grid-template-columns:minmax(0,1fr)}}
